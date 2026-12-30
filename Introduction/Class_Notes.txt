@@ -1,0 +1,47 @@
+PaperLive DevOps ::
+
+Day 1 - 29th Dec. 2027 
+
+Introduction 
+
+	- GitHub Repository 
+	
+	
+Lab --> Introduction :::
+
+	--> AWS Cloud Platform ==> Create VMs - EC2 Instances 
+	
+	
+	
+	--> DevOps 
+	
+			==> Core Concepts with Hands-on Practise. (11)
+			
+			==> Scenerios based Question & Answers.
+			
+			==> FAQs --> Concepts with Hands-on.
+	
+	
+	
+30th Dec. 2027 
+
+Lab Requirements :::
+
+	- Setup Lab Infra-Structure ::::
+	
+			- For DevOps Modules ::
+			
+				-> Create AWS EC2 Instances(Linux VMs) to Manage Open-Source DevOps Tools & Services.	
+
+	1. GitHub Account : -- Remote Repository to maintain the Project Source Code and Documents 
+	
+		- GitHub Repository --> Training Documents - Java Project / Python Project / Class Notes 
+		
+		- Active GitHub Account:
+		
+			- Use the active Email ID to create an account.
+		
+			
+	
+	
+	
